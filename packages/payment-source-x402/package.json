@@ -50,6 +50,6 @@
     "@types/http-errors": "2.0.4",
     "@types/node": "22.19.1",
     "typescript": "5.9.3",
-    "vitest": "4.1.1"
+    "vitest": "4.1.11"
   }
 }
